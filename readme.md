@@ -10,8 +10,8 @@
 
 ## some stats:
   
-  [![top langs](https://github-readme-stats.vercel.app/api/top-langs/?username=firmoholanda&layout=compact)](https://github.com/firmoholanda/github-readme-stats)
-  ![firmo holanda github stats](https://github-readme-stats.vercel.app/api?username=firmoholanda&show_icons=true)
+  [![top langs](https://github-readme-stats-fast.vercel.app/api/top-langs/?username=firmoholanda&layout=compact)](https://github.com/firmoholanda/github-readme-stats)
+  ![firmo holanda github stats](https://github-readme-stats-fast.vercel.app/api?username=firmoholanda&show_icons=true)
   
 
 ## technologies i use:
